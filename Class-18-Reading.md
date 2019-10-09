@@ -1,0 +1,1 @@
+Event Emitters are more powerful than event listeners in the respect that they can establish custom events. They can also apply across files. We want to use them for multiple applications, one of which is web sockets. 
