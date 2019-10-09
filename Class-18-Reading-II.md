@@ -1,0 +1,1 @@
+Web sockets are built on top of HTTP, so they use the same connection protocol. The primary difference is that they ask that the connection stay open, so that messages can be immediately updated without the client needing to repeatedly make GET requests on a resource. 
