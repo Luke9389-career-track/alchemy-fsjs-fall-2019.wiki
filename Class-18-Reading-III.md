@@ -1,0 +1,2 @@
+From the assigned blog post (https://socket.io/docs/rooms-and-namespaces/) socket namespaces give us the ability to name sockets, emulating a path. 
+Within a namespace, we can establish channels with 'join' and 'leave', which is like having rooms to chat in. This helps separate various concerns/topics, for categorization and appropriate logic. 
