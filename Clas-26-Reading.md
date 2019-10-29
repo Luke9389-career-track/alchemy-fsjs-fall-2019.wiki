@@ -1,0 +1,2 @@
+Aside from its IMMACULATE color scheme, the react hello world site contains a lot of useful initialization information. 
+Instead of artificially separating technologies by putting markup and logic in separate files, React separates concerns with loosely coupled units called “components” that contain both. Hence JSX.
